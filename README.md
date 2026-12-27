@@ -12,4 +12,4 @@ I work on **multimodal intelligence**. How can AI agents use what they see, read
 
 I also explore video generation and image–text retrieval in remote sensing.
 
-[Homepage](https://wang-shuhuai.github.io/) &nbsp; · &nbsp; [Google Scholar](https://scholar.google.com/citations?user=GRMilykAAAAJ)
+[Homepage](https://wang-shuhuai.github.io/)
